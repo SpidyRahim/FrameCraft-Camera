@@ -439,7 +439,7 @@ fun CameraScreen(
 
                     // 6. Subtle Smart Assistance Alignment Hint
                     val smartHint = state.smartAssist.faceHint ?: state.smartAssist.objectHint
-                    AnimatedVisibility(
+                    androidx.compose.animation.AnimatedVisibility(
                         visible = smartHint != null && (state.settings.faceDetectionEnabled || state.settings.objectDetectionEnabled),
                         enter = fadeIn(),
                         exit = fadeOut(),
@@ -462,7 +462,7 @@ fun CameraScreen(
                     }
 
                     // 7. Timer Countdown Display
-                    AnimatedVisibility(
+                    androidx.compose.animation.AnimatedVisibility(
                         visible = state.countdownSecondsRemaining > 0,
                         enter = fadeIn(),
                         exit = fadeOut(),
@@ -515,7 +515,7 @@ fun CameraScreen(
 
                     // 9. Status / Error Toast inside viewfinder bottom-top
                     val banner = state.errorMessage ?: state.statusMessage
-                    AnimatedVisibility(
+                    androidx.compose.animation.AnimatedVisibility(
                         visible = banner != null,
                         enter = fadeIn(),
                         exit = fadeOut(),
