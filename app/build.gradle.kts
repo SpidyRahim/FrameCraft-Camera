@@ -103,7 +103,7 @@ dependencies {
 
     // Bundled offline ML Kit models (no internet required after install)
     implementation(libs.mlkit.face.detection)
-    implementation(libs.mlkit.object.detection)
+    implementation(libs.mlkit.obj.detection)
 
     testImplementation(libs.junit)
     testImplementation(libs.kotlinx.coroutines.test)
