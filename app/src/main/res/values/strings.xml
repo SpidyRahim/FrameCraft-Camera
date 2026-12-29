@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FrameCraft</string>
+    <string name="app_tagline">Master the Art of Composition.</string>
+    <string name="camera_permission_title">Camera Access Required</string>
+    <string name="camera_permission_rationale">FrameCraft needs access to your camera to show a live preview with real-time composition overlays and capture photographs. Everything stays completely offline on your device.</string>
+    <string name="gallery_permission_title">Photo Library Access</string>
+    <string name="gallery_permission_rationale">Allow photo access to browse, inspect, share, or delete photographs stored on your device. FrameCraft never uploads your photos.</string>
+    <string name="privacy_summary">FrameCraft operates 100% offline. No account, no analytics, no cloud uploads. Your photographs and preferences stay exclusively on your device.</string>
+</resources>

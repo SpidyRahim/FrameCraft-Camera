@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle outer viewfinder corner brackets -->
+    <path
+        android:strokeColor="#F5F5F7"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M28,40 L28,28 L40,28 M68,28 L80,28 L80,40 M80,68 L80,80 L68,80 M40,80 L28,80 L28,68" />
+    <!-- Rule of thirds inner grid -->
+    <path
+        android:strokeColor="#66FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M45,30 L45,78 M63,30 L63,78 M30,45 L78,45 M30,63 L78,63" />
+    <!-- Gold composition aperture ring -->
+    <path
+        android:strokeColor="#E5B84B"
+        android:strokeWidth="3"
+        android:pathData="M54,43 A11,11 0 1,0 54,65 A11,11 0 1,0 54,43 Z" />
+    <!-- Focal power-point dot -->
+    <path
+        android:fillColor="#E5B84B"
+        android:pathData="M45,45m-2.6,0a2.6,2.6 0,1 1,5.2 0a2.6,2.6 0,1 1,-5.2 0" />
+    <!-- Center dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-2.2,0a2.2,2.2 0,1 1,4.4 0a2.2,2.2 0,1 1,-4.4 0" />
+</vector>
